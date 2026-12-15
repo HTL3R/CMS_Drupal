@@ -1,4 +1,4 @@
-# Drupal 11
+# Drupal 11.5 (LTS)
 
     docker compose up -d
 
